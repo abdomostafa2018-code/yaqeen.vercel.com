@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#14533C"/>
+  <rect x="40" y="40" width="432" height="432" rx="84" fill="none" stroke="#E2C27A" stroke-opacity="0.45" stroke-width="6"/>
+  <g transform="translate(256 248)">
+    <path d="M18-112a98 98 0 1 0 74 162A78 78 0 1 1 18-112z" fill="#E2C27A"/>
+    <polygon points="74,-78 82,-58 104,-58 86,-45 92,-24 74,-37 56,-24 62,-45 44,-58 66,-58" fill="#F8F6F1"/>
+  </g>
+  <text x="256" y="402" text-anchor="middle" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="76" font-weight="700" fill="#F8F6F1">يقين</text>
+</svg>

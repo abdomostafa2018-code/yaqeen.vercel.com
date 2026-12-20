@@ -1,0 +1,19 @@
+{
+  "name": "يقين — رفيقك اليومي في العبادة والسكينة",
+  "short_name": "يقين",
+  "description": "مواقيت الصلاة والتقويم الهجري بدون إنترنت، المصحف الكامل وخطة الختمة، تعليم الصلاة والقبلة، الأذكار والرقية الشرعية، حاسبة الزكاة، وصانع البطاقات والفيديو بالصوت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B110F",
+  "theme_color": "#14533C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
